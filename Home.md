@@ -9,3 +9,11 @@ Over the past few years, incidents of sexual abuse in schools have increased con
 
 **A Tamperproof digital instant reporting system with the feature of anonymously reporting of any issues can be a big step to make a school safer. Moreover, it will also promote awareness among students, parents, and staffs.**
 
+Sometimes teachers and staff don’t want to report as they fear of losing the job. Parents and Students have the same fear of getting rusticated from school. 
+Anonymous reporting is a great mechanism to mitigate that problem.
+
+Blockchain leverages the idea of encrypted and tamperproof data
+
+****So a Blockchain Based Reporting System will enhance the security and accuracy of data.****
+
+
